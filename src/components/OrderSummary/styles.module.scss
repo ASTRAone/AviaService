@@ -1,0 +1,172 @@
+.container {
+  width: 100%;
+  padding: 2rem;
+  margin-top: 2rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0 0 1.5rem 0;
+  color: #2c3e50;
+  text-align: center;
+}
+
+.emptyMessage {
+  text-align: center;
+  color: #7f8c8d;
+  padding: 3rem 1rem;
+  font-style: italic;
+  font-size: 1.1rem;
+  background: #f9f9f9;
+  border-radius: 6px;
+}
+
+.selectedServices {
+  margin-bottom: 2rem;
+}
+
+.serviceItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  border-bottom: 1px solid #eee;
+  
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.serviceInfo {
+  flex: 1;
+}
+
+.serviceName {
+  font-weight: 500;
+  margin: 0 0 0.25rem 0;
+  color: #2c3e50;
+  font-size: 1.1rem;
+}
+
+.serviceDetails {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #7f8c8d;
+  font-size: 0.9rem;
+}
+
+.serviceOperations {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.servicePrice {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.quantity {
+  background-color: #ecf0f1;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.totalSection {
+  border-top: 2px solid #ecf0f1;
+  padding-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.totalLabel {
+  font-weight: 500;
+  color: #2c3e50;
+  font-size: 1.1rem;
+}
+
+.totalAmount {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #27ae60;
+}
+
+.checkoutButton {
+  width: 100%;
+  padding: 1rem;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  
+  &:hover {
+    background-color: #219653;
+  }
+  
+  &:disabled {
+    background-color: #bdc3c7;
+    cursor: not-allowed;
+  }
+}
+
+// Tablet
+@media (max-width: 768px) {
+  .container {
+    padding: 1.5rem;
+    margin-top: 1.5rem;
+  }
+  
+  .title {
+    font-size: 1.3rem;
+    margin-bottom: 1.25rem;
+  }
+  
+  .serviceName {
+    font-size: 1rem;
+  }
+  
+  .totalLabel {
+    font-size: 1rem;
+  }
+  
+  .totalAmount {
+    font-size: 1.3rem;
+  }
+}
+
+// Mobile
+@media (max-width: 480px) {
+  .container {
+    padding: 1rem;
+    margin-top: 1rem;
+  }
+  
+  .title {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .serviceItem {
+    padding: 0.75rem 0;
+  }
+  
+  .checkoutButton {
+    padding: 0.875rem;
+    font-size: 1rem;
+  }
+}
